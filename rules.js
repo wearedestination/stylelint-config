@@ -1,5 +1,5 @@
 // Rules shared by the CSS and SCSS configs.
-module.exports = {
+export default {
     "no-descending-specificity": null,
     "selector-class-pattern": [
         "^([a-z][a-z0-9]*)(-[a-z0-9]+)*$",
@@ -84,7 +84,6 @@ module.exports = {
             ]
         }
     ],
-    "declaration-block-single-line-max-declarations": 1,
     "function-name-case": "lower",
     "length-zero-no-unit": true,
     "rule-empty-line-before": [

@@ -1,6 +1,10 @@
-# Destination StyleLint Config
+# Destination Stylelint Config
 
-Defines a set of rules used by [StyleLint](https://stylelint.io/) to enforce our SCSS/CSS coding standards
+Defines a set of rules used by [Stylelint](https://stylelint.io/) to enforce our SCSS/CSS coding standards
+
+## Requirements
+
+- Stylelint 18
 
 ## Installation
 

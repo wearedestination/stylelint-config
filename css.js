@@ -1,6 +1,6 @@
-const rules = require("./rules.js");
+import rules from "./rules.js";
 
-module.exports = {
+export default {
     "extends": "stylelint-config-standard",
     "rules": rules
 };
